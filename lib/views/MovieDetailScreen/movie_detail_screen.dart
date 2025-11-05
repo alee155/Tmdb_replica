@@ -166,19 +166,19 @@ class _MovieDetailScreenState extends State<MovieDetailScreen> {
                                     iconColor: Colors.red,
                                     onTap: () => addToWatchlist(widget.movie),
                                   ),
-                                  const SizedBox(width: 20),
+                                  const SizedBox(width: 10),
                                   CircleAvatarWidget(
                                     icon: Icons.thumb_up,
                                     iconColor: Colors.blue,
                                     onTap: () => print('Like tapped'),
                                   ),
-                                  const SizedBox(width: 20),
+                                  const SizedBox(width: 10),
                                   CircleAvatarWidget(
                                     icon: Icons.thumb_down,
                                     iconColor: Colors.orange,
                                     onTap: () => print('Dislike tapped'),
                                   ),
-                                  const SizedBox(width: 20),
+                                  const SizedBox(width: 10),
                                   CircleAvatarWidget(
                                     icon: Icons.share,
                                     iconColor: Colors.green,

@@ -25,10 +25,10 @@ class MyApp extends StatelessWidget {
         minTextAdapt: true,
         splitScreenMode: true,
         builder: (_, child) {
-          return MaterialApp(
+          return const MaterialApp(
             debugShowCheckedModeBanner: false,
-            theme: ThemeData.dark(),
-            home: const OnboardingPage(),
+            // theme: ThemeData.dark(),
+            home: OnboardingPage(),
           );
         },
       ),
